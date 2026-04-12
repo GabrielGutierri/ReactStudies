@@ -111,5 +111,3 @@ npm start   # or: npx nodemon src/index.js
 > The API runs on `http://localhost:3000`. Update the base URL in the app's fetch calls if running on a physical device.
 
 ---
-
-## 👤 Author
